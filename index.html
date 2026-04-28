@@ -3,7 +3,46 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <title>Tech Wave</title>
   </head>
-  <body></body>
+  <body>
+    <header>
+        <!-- Navbar -->
+      <nav class="flex justify-around bg-[#1A0B2E] h-24 items-center">
+        <h1 class="text-3xl font-extrabold text-white">
+          Tech<span
+            class="bg-gradient-to-tr from-[#F7E93F] via-[#FB09B4] to-[#9100F8] bg-clip-text text-transparent"
+            >Wave</span
+          >
+        </h1>
+
+        <ul class="flex gap-8 text-lg text-white">
+          <li>About</li>
+          <li>Episodes</li>
+          <li>Host</li>
+        </ul>
+
+        <button
+          class="bg-gradient-to-tr from-[#F7E93F] via-[#FB09B4] to-[#9100F8] rounded-4xl text-white text-lg px-[16px] py-[12px] flex items-center gap-1"
+        >
+          Subscribe
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="16"
+            height="16"
+            fill="currentColor"
+            class="bi bi-arrow-right"
+            viewBox="0 0 16 16"
+            \
+          >
+            <path
+              fill-rule="evenodd"
+              d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8"
+            />
+          </svg>
+        </button>
+      </nav>
+    </header>
+  </body>
 </html>
