@@ -9,7 +9,7 @@
   <body class="text-white">
     <header>
       <!-- Navbar -->
-      <nav class="flex justify-around bg-[#1A0B2E] h-24 items-center">
+      <nav class="flex p-5 sm:p-0 justify-between sm:justify-around bg-[#1A0B2E] sm:h-24 items-center">
         <h1 class="text-3xl font-extrabold text-white">
           Tech<span
             class="bg-gradient-to-tr from-[#F7E93F] via-[#FB09B4] to-[#9100F8] bg-clip-text text-transparent"
@@ -17,16 +17,16 @@
           >
         </h1>
 
-        <ul class="flex gap-8 text-lg text-white">
+        <ul class="gap-8 text-lg text-white hidden sm:flex">
           <li>About</li>
           <li>Episodes</li>
           <li>Host</li>
         </ul>
 
         <button
-          class="bg-gradient-to-tr from-[#F7E93F] via-[#FB09B4] to-[#9100F8] rounded-4xl text-white text-lg px-[16px] py-[12px] flex items-center gap-1"
+          class="bg-gradient-to-tr from-[#F7E93F] via-[#FB09B4] to-[#9100F8] rounded-4xl text-white text-lg px-[16px] py-[12px] hidden sm:flex items-center gap-2"
         >
-          Subscribe
+          <span class="font-semibold m-0 text-base/0">Subscribe</span>
           <svg
             xmlns="http://www.w3.org/2000/svg"
             width="16"
@@ -42,28 +42,31 @@
             />
           </svg>
         </button>
+        <div class="sm:hidden">
+          <img src="assets/hamburger-menu.png" alt="">
+        </div>
       </nav>
       <hr class="border-t-1 border-[#6639a0]" />
       <!-- Banner -->
       <section
-        class="bg-[url(/assets/hero-bg.png)] bg-center h-screen flex justify-center items-center"
+        class="bg-[url(/assets/hero-bg.png)]  bg-center sm:h-screen flex justify-center items-center"
       >
-        <div>
-          <div class="relative w-fit mx-auto">
+        <div class="py-10 px-5 sm:py-0 sm:px-0">
+          <div class="relative w-[200px] sm:w-fit mx-auto">
             <img src="assets/hero-circle.png" class="block" />
 
-            <img
+            <img 
               src="assets/microphone.png"
-              class="absolute inset-0 m-auto z-10"
+              class="absolute inset-0 m-auto z-10 h-auto w-[47px] sm:w-fit"
             />
             <span
-              class="font-semibold text-lg bg-[#00FF88] text-[#1A0B2E] px-4 py-2 rounded-4xl absolute top-0 right-7 shadow-[0_0_20px_#00FF88]"
+              class="font-semibold text-lg bg-[#00FF88] text-[#1A0B2E] px-4 py-2 rounded-4xl absolute top-0 right-0 sm:right-7 shadow-[0_0_20px_#00FF88]"
               >NEW</span
             >
           </div>
 
-          <div>
-            <h1 class="text-6xl font-bold text-center mt-10 mb-2">TechWave</h1>
+          <div class="w-[400px] sm:w-auto">
+            <h1 class="text-[40px] sm:text-6xl font-bold text-center mt-10 mb-2">TechWave</h1>
             <p class="text-center opacity-80">
               Your daily dose of tech insights, productivity hacks, and personal
               growth
@@ -73,7 +76,7 @@
                 class="flex items-center gap-2 text-lg bg-gradient-to-tr from-[#F7E93F] via-[#FB09B4] to-[#9100F8] rounded-4xl text-white text-lg px-[20px] py-[12px]"
               >
                 <span><img src="assets/spotify.png" alt="" /></span>
-                <span class="font-semibold">Listen on spotify</span>
+                <span class="font-semibold text-base/0">Listen on spotify</span>
               </button>
               <button
                 class="flex items-center gap-2 text-[#00FF88] border-2 rounded-4xl px-[20px] py-[12px]"
@@ -88,16 +91,16 @@
     </header>
     <main>
       <!-- about the podcast -->
-      <section class="bg-[#1A0B2E] pb-[120px]">
-        <div class="w-[1200px] m-auto text-center">
-          <h2 class="pt-[50px] text-5xl font-bold">About The Podcast</h2>
-          <p class="text-base/8 mt-4 opacity-80">
+      <section class="bg-[#1A0B2E] py-10 sm:pb-[120px]">
+        <div class="w-[400px] sm:w-[1200px] m-auto text-center">
+          <h2 class="text-[32px] sm:text-5xl font-bold">About The Podcast</h2>
+          <p class="text-base/5 sm:text-base/8 mt-4 opacity-80">
             TechWave is your go-to podcast for staying ahead in the fast-paced
             world of technology.
-            <br />
+            <br class="hidden sm:block" />
             We break down complex topics into digestible insights, explore
             productivity strategies that actually work,
-            <br />
+            <br class="hidden sm:block" />
             and share stories of personal growth from industry leaders.
             <br />
             <br />
@@ -107,8 +110,8 @@
             </span>
           </p>
         </div>
-        <hr class="w-[1200px] m-auto opacity-10 my-[80px]" />
-        <div class="flex gap-20 justify-center text-center">
+        <hr class="w-[400px] sm:w-[1200px] m-auto opacity-10 my-[80px]" />
+        <div class="grid grid-cols-2 sm:flex flex-wrap gap-10 w-[400px] sm:w-auto m-auto justify-center text-center">
           <div>
             <span class="text-[#00FF88] text-5xl font-black">150K+</span>
             <p class="opacity-80 mt-4">MONTHLY LISTENERS</p>
@@ -128,11 +131,11 @@
         </div>
       </section>
 
-      <section class="bg-[#230E3D] py-[120px]">
-        <h2 class="text-5xl text-center font-bold">Why Choose TechWave</h2>
-        <div class="grid grid-cols-3 w-[1200px] m-auto gap-4 mt-10">
+      <section class="bg-[#230E3D] py-10 sm:py-[120px]">
+        <h2 class="text-[32px] sm:text-5xl text-center font-bold">Why Choose TechWave</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-3 w-[400px] sm:w-[1200px] m-auto gap-4 mt-10">
           <div
-            class="flex items-center col-span-1 row-span-2 bg-[#351165] p-10 rounded-4xl"
+            class="flex items-center col-span-1 sm:row-span-2 bg-[#351165] p-10 rounded-4xl"
           >
             <div>
               <img src="assets/headphone.png" alt="" />
@@ -144,7 +147,7 @@
               </p>
             </div>
           </div>
-          <div class="col-span-2 bg-[#351165] p-10 rounded-4xl">
+          <div class="sm:col-span-2 bg-[#351165] p-10 rounded-4xl">
             <img src="assets/device.png" alt="" />
             <h5 class="text-2xl font-bold mt-4">Mobile Friendly</h5>
             <p class="opacity-60 mt-4">
@@ -152,14 +155,14 @@
               downloads.
             </p>
           </div>
-          <div class="col-span-2 bg-[#351165] p-10 rounded-4xl">
+          <div class="sm:col-span-2 bg-[#351165] p-10 rounded-4xl">
             <img src="assets/location.png" alt="" />
             <h5 class="text-2xl font-bold mt-4">Global Community</h5>
             <p class="opacity-60 mt-4">
               Connect with tech enthusiasts from over 120 countries worldwide.
             </p>
           </div>
-          <div class="col-span-2 bg-[#351165] p-10 rounded-4xl">
+          <div class="sm:col-span-2 bg-[#351165] p-10 rounded-4xl">
             <img src="assets/resource.png" alt="" />
             <h5 class="text-2xl font-bold mt-4">Exclusive Interviews</h5>
             <p class="opacity-60 mt-4">
@@ -181,11 +184,11 @@
       </section>
 
       <!-- Featured Episodes -->
-      <section class="bg-[#1A0B2E] py-[120px]">
-        <div class="w-[1200px] m-auto">
-          <h1 class="text-center text-5xl font-bold">Featured Episodes</h1>
+      <section class="bg-[#1A0B2E] py-[40px] sm:py-[120px]">
+        <div class="w-[400px] sm:w-[1200px] m-auto">
+          <h1 class="text-center text-[32px] sm:text-5xl font-bold">Featured Episodes</h1>
 
-          <div class="mt-10 grid grid-cols-3 gap-[30px]">
+          <div class="mt-10 grid sm:grid-cols-3 gap-[30px]">
             <div class="overflow-hidden rounded-2xl">
               <div>
                 <iframe
@@ -290,31 +293,31 @@
             </div>
           </div>
 
-          <h1 class="text-center text-5xl font-bold mt-[120px] mb-10">
+          <h1 class="text-center text-[32px] sm:text-5xl font-bold mt-[60px] sm:mt-[120px] mb-10">
             Meet the host
           </h1>
-          <div class="bg-[#250D44] flex items-center gap-6 p-10 rounded-2xl">
-            <div><img src="assets/host.png" alt="" /></div>
-            <div class=" bg-[#250D44] w-[896px]">
+          <div class="bg-[#250D44] flex flex-col sm:flex-row items-center gap-6 p-10 rounded-2xl">
+            <div class="w-[150px] sm:w-[200px]"><img src="assets/host.png" alt="" /></div>
+            <div class="bg-[#250D44] w-[400px] sm:w-[896px] text-center sm:text-start">
               <h3 class="font-bold text-[32px]">Alex Kumar</h3>
-              <p class="my-3 opacity-60 ">
+              <p class="my-3 opacity-60">
                 Tech entrepreneur, productivity expert, and lifelong learner.
                 Alex has been in the tech industry for over 10 years, working
                 with startups and Fortune 500 companies. Through TechWave, Alex
                 shares insights from industry leaders and practical advice for
                 anyone looking to grow in tech.
               </p>
-              <div class="flex items-center gap-2">
+              <div class="flex items-center gap-2 justify-center sm:justify-start">
                 <span class="border border-[#533C72] rounded-full p-2.5">
                   <img src="assets/linkedin.png" alt="" />
                 </span>
-                <span class="border border-[#533C72] rounded-full p-2.5 ">
+                <span class="border border-[#533C72] rounded-full p-2.5">
                   <img src="assets/x.png" alt="" />
                 </span>
-                <span class="border border-[#533C72] rounded-full p-2.5 ">
+                <span class="border border-[#533C72] rounded-full p-2.5">
                   <img src="assets/instagram.png" alt="" />
                 </span>
-                <span class="border border-[#533C72] rounded-full p-2.5 ">
+                <span class="border border-[#533C72] rounded-full p-2.5">
                   <img src="assets/youtube.png" alt="" />
                 </span>
               </div>
@@ -323,5 +326,36 @@
         </div>
       </section>
     </main>
+    <footer
+      class="bg-[url(/assets/footer-bg.png)] bg-center bg-cover sm:h-[412px] flex justify-center items-center"
+    >
+      <div class="text-center w-[400px] sm:w-auto py-10 sm:py-0">
+        <h1 class="font-black text-[32px] sm:text-6xl">
+          Tech<span
+            class="bg-gradient-to-tr from-[#F7E93F] via-[#FB09B4] to-[#9100F8] bg-clip-text text-transparent"
+            >Wave</span
+          >
+        </h1>
+        <div class="flex flex-wrap w-[255px] sm:w-auto m-auto gap-4 sm:gap-10 my-8 justify-center">
+          <div class="flex gap-2 items-center">
+            <span><img src="assets/spotify.png" alt="" /></span>
+            <span class="opacity-60">Spotify</span>
+          </div>
+          <div class="flex gap-2 items-center">
+            <span><img src="assets/apple-podcast.png" alt="" /></span>
+            <span class="opacity-60">Apple Podcasts</span>
+          </div>
+          <div class="flex gap-2 items-center">
+            <span><img src="assets/youtube-podcast.png" alt="" /></span>
+            <span class="opacity-60">YouTube</span>
+          </div>
+          <div class="flex gap-2 items-center">
+            <span><img src="assets/twitter.png" alt="" /></span>
+            <span class="opacity-60">Twitter</span>
+          </div>
+        </div>
+        <div class="opacity-60">&copy; 2026 TechWave Podcast. All right reserved.</div>
+      </div>
+    </footer>
   </body>
 </html>
